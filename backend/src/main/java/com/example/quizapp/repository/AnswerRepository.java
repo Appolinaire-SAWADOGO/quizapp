@@ -1,0 +1,12 @@
+package com.example.quizapp.repository;
+
+import com.example.quizapp.model.Answer;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+/**
+ * Repository pour l'entité Answer
+ */
+@Repository
+public interface AnswerRepository extends JpaRepository<Answer, Long> {
+}
